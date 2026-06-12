@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية - فهد مبارك الدوسري</title>
+    <!-- Bootstrap 5 RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        
+        /* تنسيق القسم الجانبي */
+        .sidebar {
+            background: linear-gradient(135deg, #2c3e50, #4ca1af);
+            color: white;
+            padding: 2rem;
+            height: 100%;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                min-height: auto;
+                padding-bottom: 3rem;
+            }
+        }
+
+        .profile-img-container {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 2rem;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info-item i {
+            font-size: 1.2rem;
+            margin-left: 15px;
+            width: 30px;
+        }
+
+        /* تنسيق المحتوى الرئيسي */
+        .main-content {
+            padding: 3rem;
+            background-color: white;
+            min-height: 100vh;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            border-bottom: 3px solid #4ca1af;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        .skill-item {
+            margin-bottom: 1rem;
+        }
+
+        .progress {
+            height: 10px;
+            border-radius: 5px;
+        }
+
+        .progress-bar {
+            background-color: #2c3e50;
+        }
+
+        .objective-box {
+            background-color: #f8f9fa;
+            border-right: 5px solid #4ca1af;
+            padding: 1.5rem;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            
+            <!-- القسم الجانبي (المعلومات الشخصية) -->
+            <div class="col-md-4 col-lg-3">
+                <div class="sidebar text-center">
+                    
+                    <!-- الصورة الشخصية -->
+                    <div class="profile-img-container">
+                        <!-- قمت بوضع رابط الصورة المرفقة هنا. يفضل استبداله برابط صورة ثابت أو ملف محلي -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/f67a48e0-19ef-4e1f-b160-e367f862014a.jpeg?auth_key=1881264564-0a7606a50086420b9cb35efd7c62bfea-0-9fabf8d0d049a8e9d19e083d6f22914a" alt="فهد الدوسري" class="profile-img">
+                    </div>
+
+                    <h2 class="mb-3">فهد مبارك الدوسري</h2>
+                    
+                    <div class="text-start mt-4">
+                        <h5 class="mb-3"><i class="bi bi-person-vcard-fill"></i> معلومات التواصل</h5>
+                        
+                        <div class="contact-info-item">
+                            <i class="bi bi-phone-fill"></i>
+                            <span>0597802665</span>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <span style="font-size: 0.9rem; word-break: break-all;">3mmoa2@gmail.com</span>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>المملكة العربية السعودية</span>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <i class="bi bi-calendar-date-fill"></i>
+                            <span>20/10/2004م</span>
+                        </div>
+
+                        <hr class="bg-white opacity-50">
+                        
+                        <h5 class="mb-3 mt-4"><i class="bi bi-info-circle-fill"></i> معلومات إضافية</h5>
+                        
+                        <div class="contact-info-item">
+                            <i class="bi bi-flag-fill"></i>
+                            <span>الجنسية: سعودي</span>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <i class="bi bi-person-badge-fill"></i>
+                            <span>الهوية: 1127102737</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم الرئيسي (المحتوى) -->
+            <div class="col-md-8 col-lg-9">
+                <div class="main-content">
+                    
+                    <!-- الهدف الوظيفي -->
+                    <section class="mb-5">
+                        <h3 class="section-title"><i class="bi bi-bullseye"></i> الهدف الوظيفي</h3>
+                        <div class="objective-box">
+                            <p class="mb-0 lead" style="font-size: 1.1rem;">
+                                أرغب بالحصول على وظيفة استطيع من خلالها تطوير مهاراتي وأن أكون عنصراً فعالاً في عملي وأن أكون منتمياً لجهة عملي بكل إخلاص وأمانة.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- المؤهلات العلمية -->
+                    <section class="mb-5">
+                        <h3 class="section-title"><i class="bi bi-mortarboard-fill"></i> المؤهلات العلمية</h3>
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">ثانوية عامة</h5>
+                                <p class="card-text text-muted">مسار علمي / أدبي (حسب التخصص)</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- المهارات -->
+                    <section class="mb-5">
+                        <h3 class="section-title"><i class="bi bi-gear-wide-connected"></i> المهارات الشخصية</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="skill-item">
+                                    <label>إجادة استخدام الحاسب الآلي</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <label>الدقة والانضباط في العمل</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <label>الأمانة في التعامل</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="skill-item">
+                                    <label>القدرة على تحمل ضغط العمل</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <label>اللباقة في التحدث</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <label>قوة الشخصية والحضور</label>
+                                    <div class="progress">
+                                        <div class="progress-bar" role="progressbar" style="width: 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
